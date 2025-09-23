@@ -2,7 +2,7 @@
 
 <div align="center">
  
-<center>⚠️Notice⚠️ - ‼️ ye design bas gimmick hai, ye kisi kaam ka nahi ‼️<center>
+<center>⚠️NOTICE : ⚠️ - ‼️ ye design bas gimmick hai, ye kisi kaam ka nahi ‼️<center>
 </div>
 
 
