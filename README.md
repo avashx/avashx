@@ -2,12 +2,12 @@
 
 <div align="center">
  
-<center>⚠️NOTICE : ⚠️ - ‼️ ye design bas gimmick hai, ye kisi kaam ka nahi ‼️<center>
+<center>⚠️NOTICE : ⚠️ - ‼️  ‼️<center>
 </div>
 
 
-#  mai kon hu?
-->Hellooo!! mai Aman hu and this is my git 👊<br>->u can explore repo <br><br>->⚠️doosra warning⚠️ - projects are unorganized and randomly pushed<br>-> know more about a_man : http://amanv.me/<br><br>
+#  Who am I?
+->Hello!! i m Aman 👊<br>->u can explore repo <br><br>->⚠️ -My major projects are private so u can't access repo <br>-> know more about me at : http://amanv.me/<br><br>
 
 
 
