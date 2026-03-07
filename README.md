@@ -2,12 +2,12 @@
 
 <div align="center">
  
-<center>⚠️NOTICE : ⚠️ - ‼️  ‼️<center>
+<center>⚠️NOTICE : ⚠️ - ‼️ not all repo is visbile, if required mail me to get access or visit amanv.me‼️<center>
 </div>
 
 
 #  Who am I?
-->Hello!! i m Aman 👊<br>->u can explore repo <br><br>->⚠️ -My major projects are private so u can't access repo <br>-> know more about me at : http://amanv.me/<br><br>
+->Hello!! i m Aman 👊<br>->u can explore repo <br><br>->⚠️ -My major projects are private so u can't access it for now <br>-> know more about me at : http://amanv.me/<br><br>
 
 
 
