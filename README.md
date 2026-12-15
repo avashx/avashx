@@ -2,7 +2,7 @@
 
 <div align="center">
  
-<center>⚠️NOTICE : ⚠️ - ‼️ not all repo is visbile, if required mail me to get access or visit amanv.me‼️<center>
+<center>⚠️NOTICE : ⚠️ - ‼️ not all repo is visbile, if required mail me to get access or visit amans.me‼️<center>
 </div>
 
 
